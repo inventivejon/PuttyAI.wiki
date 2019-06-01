@@ -29,8 +29,8 @@ Subset of commands:
 2. Command update of Register
 3. Command update of software
 4. Check for any questions
-4.1. Question if software can be updated or installed
-4.2. Question if bootloader change is ok (with file diff)
+   1. Question if software can be updated or installed
+   2. Question if bootloader change is ok (with file diff)
 Verification:
 1. Command update again and verify that no updates are left
 
