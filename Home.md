@@ -34,10 +34,15 @@ Subset of commands:
 Verification:
 1. Command update again and verify that no updates are left
 
+The command can be represented as JSON string which would enable a simple RESTfull based API implementation.
+
 Additionally the detection and error correction network is the important step there.
 
 How to avoid abuse:
-Szenario 1: 
+Szenario 1:
+An open solution server offers a strategy I need right now.
+I use the strategy offered but the description the computer thinks he is executing differs from the real code.
+Result: One could hide security sensitive code and can access my system.
 
 Third Party Licenses:
 - 
