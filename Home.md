@@ -7,10 +7,19 @@ A lot of posts and tutorials exist that try to help other people with technologi
 What if it would be possible to create a shell that would understand 'normal' language and that is intelligent enpugh to help me with most of the known issues in the internet. Setting up stuff is a very gould example.
 
 The Dream
+Intelligent shell that learns from you and others and shares the learned stuff to others.
 
 More detailled Use Cases:
+- Install xyz
+- How much CPUs do I have?
+- #ls -la
+- Show me the folder with most activity
+- 
 
 Architecture Thoughts:
+- Servers with the learned essence
+- Differentiating between personal content and public shareable content
+- NLP Agent to understand intent
 
 How to avoid abuse:
 
