@@ -1,6 +1,6 @@
-Welcome to the PuttyAI wiki!
+### Welcome to the PuttyAI wiki!
 
-Where does this come from?
+## Where does this come from?
 
 
 The Dream
