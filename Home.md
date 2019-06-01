@@ -21,14 +21,23 @@ Architecture Thoughts:
 - Differentiating between personal content and public shareable content
 - NLP Agent to understand intent
 
-Every command is based on intent subset of other command verification step.
+Every command is based on intent, subset of other commands and the verification step.
 Example:
 Intent: Update everything
 Subset of commands:
 1. Check linux version
-2. 
+2. Command update of Register
+3. Command update of software
+4. Check for any questions
+4.1. Question if software can be updated or installed
+4.2. Question if bootloader change is ok (with file diff)
+Verification:
+1. Command update again and verify that no updates are left
+
+Additionally the detection and error correction network is the important step there.
 
 How to avoid abuse:
+Szenario 1: 
 
 Third Party Licenses:
 - 
