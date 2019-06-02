@@ -52,4 +52,4 @@ Result: One could hide security sensitive code and can access my system.
 Actually this is not limited to terminals. Overtime a connection framework would be better. But as a starting point a simple ssh terminal will work. 
 
 Third Party Licenses:
-- 
+- [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - MIT-License ([here](https://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html))
