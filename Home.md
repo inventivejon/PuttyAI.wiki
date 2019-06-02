@@ -49,7 +49,7 @@ I use the strategy offered but the description the computer thinks he is executi
 Result: One could hide security sensitive code and can access my system.
 
 # Decisions for the terminal:
-Actually this is not limited to terminals. Overtime a connection framework would be better. But as a starting point a simple ssh terminal will work. 
+Actually this is not limited to terminals. Overtime a connection framework would be better. But as a starting point a simple ssh terminal will work. I will use the original PuTTY Code (see comment of the PuTTY Code folder for the current used version)
 
 Third Party Licenses:
 - [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - MIT-License ([here](https://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html))
