@@ -47,8 +47,8 @@ An open solution server offers a strategy I need right now.
 I use the strategy offered but the description the computer thinks he is executing differs from the real code.
 Result: One could hide security sensitive code and can access my system.
 
-Decisions for the terminal:
-- 
+#Decisions for the terminal:
+Actually this is not limited to terminals. Overtime a connection framework would be better. But as a starting point a simple ssh terminal will work. As a first shot I will use [MinTTY](http://mintty.github.io/).
 
 Third Party Licenses:
 - 
