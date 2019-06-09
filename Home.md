@@ -9,6 +9,8 @@ What if it would be possible to create a shell that would understand 'normal' la
 # The Dream
 Intelligent shell that learns from you and others and shares the learned stuff to others.
 
+As a side effect it can create tutorials from the commands that were sent.
+
 # The name PuttyAI
 Is simply a working name. I think it will change later on. But for now I actually like the meaning of the word putty a something that is somehow sticking all together.
 
