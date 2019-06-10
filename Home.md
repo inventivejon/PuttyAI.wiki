@@ -26,6 +26,7 @@ Is simply a working name. I think it will change later on. But for now I actuall
 - Servers with the learned essence
 - Differentiating between personal content and public shareable content
 - NLP Agent to understand intent
+- In order to support low cpu clients the shell will have an option to act as satellite and leave intent and solution detection to server. This means the client sends all strings to the server and the server sends back solution strings.
 
 ## NLP Agent for intent
 Most NLP agents are written in Python. Therefore the C# Project needs to be able to execute Python code.
