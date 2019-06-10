@@ -33,6 +33,13 @@ Most NLP agents are written in Python. Therefore the C# Project needs to be able
 I will use [IronPython](https://ironpython.net/) for this part.
 As a first approach I will use [DeepPavlov](https://github.com/DeepPavlov) and [nlp-intent-toolkit](https://github.com/mlehman/nlp-intent-toolkit/) for indent detection.
 
+## The Backend
+The backend is an ASP.NET Core 2.2 api running on IIS or in docker.
+It is an interesting possibility to develop the backend based on different technology. For example a Node.JS backend in addition could be interesting.
+
+### Network topology of the backend
+The final vision is a decentralized or event distributed backend system that exchanges wisdown/experiences based on most need and redundance in the network. But for now it simply will be one running backend you can connect the shell to. It will not connect to other backends or share wisdom. Of course if somebody else has time to develop on the p2p network stack and how to exchange wisdom he is happily invited.
+
 Every command is based on intent, subset of other commands and the verification step.
 Example:
 Intent: Update everything
