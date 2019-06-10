@@ -40,6 +40,7 @@ It is an interesting possibility to develop the backend based on different techn
 ### Network topology of the backend
 The final vision is a decentralized or event distributed backend system that exchanges wisdown/experiences based on most need and redundance in the network. But for now it simply will be one running backend you can connect the shell to. It will not connect to other backends or share wisdom. Of course if somebody else has time to develop on the p2p network stack and how to exchange wisdom he is happily invited.
 
+## The command structure
 Every command is based on intent, subset of other commands and the verification step.
 Example:
 Intent: Update everything
