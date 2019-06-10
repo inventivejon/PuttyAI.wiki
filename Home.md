@@ -27,6 +27,10 @@ Is simply a working name. I think it will change later on. But for now I actuall
 - Differentiating between personal content and public shareable content
 - NLP Agent to understand intent
 
+## NLP Agent for intent
+Most NLP agents are written in Python. Therefore the C# Project needs to be able to execute Python code.
+I will use [IronPython](https://ironpython.net/) for this part.
+
 Every command is based on intent, subset of other commands and the verification step.
 Example:
 Intent: Update everything
@@ -55,3 +59,4 @@ Actually this is not limited to terminals. Overtime a connection framework would
 
 # Third Party Licenses:
 - [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - MIT-License ([here](https://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html))
+- [IronPython](https://ironpython.net/) - Apache License 2.0 ([here](https://github.com/IronLanguages/ironpython2/blob/master/LICENSE))
