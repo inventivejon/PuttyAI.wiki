@@ -30,7 +30,7 @@ Is simply a working name. I think it will change later on. But for now I actuall
 ## NLP Agent for intent
 Most NLP agents are written in Python. Therefore the C# Project needs to be able to execute Python code.
 I will use [IronPython](https://ironpython.net/) for this part.
-As a first approach I will use [DeepPavlov](https://github.com/DeepPavlov) for indent detection.
+As a first approach I will use [DeepPavlov](https://github.com/DeepPavlov) and [nlp-intent-toolkit](https://github.com/mlehman/nlp-intent-toolkit/) for indent detection.
 
 Every command is based on intent, subset of other commands and the verification step.
 Example:
@@ -62,3 +62,4 @@ Actually this is not limited to terminals. Overtime a connection framework would
 - [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - MIT-License ([here](https://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html))
 - [IronPython](https://ironpython.net/) - Apache License 2.0 ([here](https://github.com/IronLanguages/ironpython2/blob/master/LICENSE))
 - [DeepPavlov](https://github.com/DeepPavlov) - Apache License 2.0 ([here](https://github.com/deepmipt/DeepPavlov/blob/master/LICENSE))
+- [nlp-intent-toolkit](https://github.com/mlehman/nlp-intent-toolkit/) - The Unlicense ([here](https://github.com/mlehman/nlp-intent-toolkit/blob/master/LICENSE))
