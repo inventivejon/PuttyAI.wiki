@@ -3,11 +3,10 @@ Simply continue on the work step where the last person stopped. Feel free to edi
 
 # The Dream
 Intelligent shell that learns from you and others and shares the learned stuff to others.
-
 As a side effect it can create tutorials from the commands that were sent.
 
 # The name PuttyAI
-Is simply a working name. I think it will change later on. But for now I actually like the meaning of the word putty a something that is somehow sticking all together.
+Is simply a working name. For now I like the meaning of the word putty as something that is somehow sticking everything together.
 
 # More detailled Use Cases:
 - Install xyz
@@ -60,10 +59,12 @@ I use the strategy offered but the description the computer thinks he is executi
 Result: One could hide security sensitive code and can access my system.
 
 # Decisions for the terminal:
-Actually this is not limited to terminals. Overtime a connection framework would be better. But as a starting point a simple ssh terminal will work. I will use the original PuTTY Code (see comment of the PuTTY Code folder for the current used version)
+Actually this is not limited to terminals. Overtime a connection framework would be better. But as a starting point a simple ssh terminal will work.
 
 # Third Party Licenses:
-- [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - MIT-License ([here](https://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html))
 - [IronPython](https://ironpython.net/) - Apache License 2.0 ([here](https://github.com/IronLanguages/ironpython2/blob/master/LICENSE))
 - [DeepPavlov](https://github.com/DeepPavlov) - Apache License 2.0 ([here](https://github.com/deepmipt/DeepPavlov/blob/master/LICENSE))
 - [nlp-intent-toolkit](https://github.com/mlehman/nlp-intent-toolkit/) - The Unlicense ([here](https://github.com/mlehman/nlp-intent-toolkit/blob/master/LICENSE))
+
+# Not used any more third party components:
+- [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - MIT-License ([here](https://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html))
