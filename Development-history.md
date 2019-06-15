@@ -3,4 +3,11 @@ I am actually using [Putty](https://www.putty.org/) a lot to setup and manage se
 A lot of posts and tutorials exist that try to help other people with technological issues and steps or give tips how to make a technology more secure.
 What if it would be possible to create a shell that would understand 'normal' language and that is intelligent enpugh to help me with most of the known issues in the internet. Setting up stuff is a very gould example
 
- I will use the original PuTTY Code (see comment of the PuTTY Code folder for the current used version)
+# First steps
+A lot of different subjects need to be addressed to get a first version running.
+As a first step a simple windows console with a working SSH connection will do.
+
+## The shell/bash/console (What is the right term by the way?)
+I first thought it would be a good idea to base on the PuTTY project since it contains all features that are relevant in the first place and the license would fit to the project...
+After downloading the project and compiling the project (which works fine with Visual Studio 2019 (the VS2012 folder)) I realized that it would be much more complicated to transform the C code from PuTTY into something useable than simply rewriting the small pack of functions I need on my own in C#. Therefore I removed the Putty project again from the repository.
+ 
