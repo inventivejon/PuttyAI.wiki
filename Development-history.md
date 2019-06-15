@@ -8,6 +8,8 @@ A lot of different subjects need to be addressed to get a first version running.
 As a first step a simple windows console with a working SSH connection will do.
 
 ## The shell/bash/console (What is the right term by the way?)
+### Basing on PuTTY?
 I first thought it would be a good idea to base on the PuTTY project since it contains all features that are relevant in the first place and the license would fit to the project...
 After downloading the project and compiling the project (which works fine with Visual Studio 2019 (the VS2012 folder)) I realized that it would be much more complicated to transform the C code from PuTTY into something useable than simply rewriting the small pack of functions I need on my own in C#. Therefore I removed the Putty project again from the repository.
- 
+### Using Shell as control in Windows GUI?
+
