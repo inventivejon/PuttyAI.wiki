@@ -1,1 +1,1 @@
-u
+Please follow the coding guidelines from [csharpcodingguidelines.com](https://csharpcodingguidelines.com/) in version 5.3.0. You can get the document and the cheat sheet [here](https://github.com/dennisdoomen/csharpguidelines/releases/tag/5.3.0)
